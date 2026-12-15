@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-deep: #08173B;
+  --color-on-navy-deep: #FFFFFF;
+  --color-brand-navy: #0F2B6B;
+  --color-on-brand-navy: #FFFFFF;
+  --color-brand-green: #1B7A32;
+  --color-on-brand-green: #FFFFFF;
+  --color-brand-yellow: #F5C400;
+  --color-on-brand-yellow: #241A00;
+  --color-success: #1B7A32;
+  --color-on-success: #FFFFFF;
+
+  --color-light-primary: #001649;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0F2B6B;
+  --color-light-on-primary-container: #FFFFFF;
+  --color-light-secondary: #006E28;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #D6F7DA;
+  --color-light-on-secondary-container: #003911;
+  --color-light-tertiary: #745B00;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFEFCD;
+  --color-light-on-tertiary-container: #3D2F00;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #410002;
+  --color-light-background: #F9F9FF;
+  --color-light-on-background: #121C2A;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-dim: #D0DAEE;
+  --color-light-surface-bright: #F9F9FF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F3F6FC;
+  --color-light-surface-container: #EBF0FA;
+  --color-light-surface-container-high: #DFE9FD;
+  --color-light-surface-container-highest: #D9E3F7;
+  --color-light-on-surface: #121C2A;
+  --color-light-surface-variant: #E1E2EE;
+  --color-light-on-surface-variant: #444650;
+  --color-light-outline: #757681;
+  --color-light-outline-variant: #C5C6D2;
+
+  --color-dark-on-surface-variant: #D9E3F7;
+  --color-dark-outline-variant: #2C4384;
+
+  --font-display: "Red Hat Display", sans-serif;
+  --font-headline: "Red Hat Display", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 48px;
+  --spacing-section-lg: 80px;
+  --spacing-page-margin: 24px;
+}
+
+@layer base {
+  .material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+    font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
